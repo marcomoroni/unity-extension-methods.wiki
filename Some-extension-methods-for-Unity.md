@@ -1,5 +1,3 @@
-# Some extension methods for Unity
-
 ### `Vector2`
 
 * `With()`
